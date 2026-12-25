@@ -1,0 +1,11 @@
+policy:
+  fail_on:            # HARD GATE: blocks the merge
+    - severity: CRITICAL
+    - severity: HIGH
+  warn_on:            # SOFT GATE: report only
+    - severity: MEDIUM
+    - severity: LOW
+  ignore:             # temporary exception
+    - cve_id: CVE-2025-13465
+      reason: "Lab example of a temporary exception"
+      expires: 2027-01-24
